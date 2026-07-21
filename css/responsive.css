@@ -1,0 +1,14 @@
+@media (max-width: 720px) {
+  .site-header {
+    padding-inline: 16px;
+  }
+
+  .page {
+    width: min(100% - 24px, 1100px);
+    padding-block: 32px;
+  }
+
+  .hero {
+    padding: 24px;
+  }
+}
